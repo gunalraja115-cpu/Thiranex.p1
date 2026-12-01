@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Guna about web development, projects and learning opportunities.">
+  <meta name="author" content="Guna">
+  <title>Contact | Guna — Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><a class="logo" href="index.html" aria-label="Guna home">GUNA<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><ul>
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Projects</a></li><li><a aria-current="page" href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+  <main id="main" class="section-wrap page-content">
+    <p class="eyebrow">OPEN A CHANNEL / CONTACT</p><h1>Let's <span>connect</span></h1>
+    <p class="intro-text">Have a project idea or want to connect? Send a message using the form.</p>
+    <section class="contact-layout" aria-label="Contact information and form">
+      <aside class="contact-info"><h2>Contact details</h2><p>I'm happy to connect about learning, collaboration and web projects.</p><p><strong>Email:</strong> <a href="mailto:gunalraja115@gmail.com">gunalraja115@gmail.com</a></p><p class="small-note">Replace this sample email with your preferred contact address.</p></aside>
+      <form class="contact-form" id="contact-form">
+        <div class="form-field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required></div>
+        <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+        <button class="button primary" type="submit">Validate message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <p class="small-note">Demo form: it validates your entries in the browser but does not send or store messages.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© <span data-year>2026</span> Guna. Built with semantic HTML5.</p><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
