@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Real-time weather dashboard with temperature, humidity and wind speed.">
+
+    <meta name="author" content="Guna">
+
+    <title>WeatherNow | Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="css/weather.css">
+
+    <script src="js/weather.js" defer></script>
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                Weather<span>Now.</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Portfolio Home</a>
+                <a href="#weather">Weather</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+
+    <main id="main" class="container">
+
+        <section class="hero">
+
+            <p class="subtitle">LIVE WEATHER DASHBOARD</p>
+
+            <h1>Weather <span>Updates</span></h1>
+
+            <p class="description">
+                Search your city and discover the current weather
+                conditions in real time.
+            </p>
+
+        </section>
+
+        <!-- Search Section -->
+
+        <section class="search-section" aria-label="Search weather">
+
+            <form id="search-form">
+
+                <label for="city-input">Enter your city name</label>
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="city-input"
+                        placeholder="Example: Chennai"
+                        autocomplete="off"
+                        maxlength="80"
+                        required
+                    >
+
+                    <button type="submit" id="search-button">
+                        Search
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Loading Message -->
+
+        <p id="loading" class="loading" role="status" hidden>
+            Fetching weather information...
+        </p>
+
+        <!-- Error Message -->
+
+        <p id="error-message" class="error-message"
+            role="alert" hidden>
+        </p>
+
+        <!-- Weather Result -->
+
+        <section id="weather" class="weather-section"
+            aria-label="Current weather" hidden>
+
+            <div class="weather-main">
+
+                <div class="location-info">
+
+                    <p class="small-heading">CURRENT LOCATION</p>
+
+                    <h2 id="city-name">City Name</h2>
+
+                    <p id="country-name">Country</p>
+
+                    <p id="weather-time"></p>
+
+                </div>
+
+                <div class="weather-icon" id="weather-icon"
+                    aria-hidden="true">
+                    ☀️
+                </div>
+
+            </div>
+
+            <div class="temperature-section">
+
+                <h2>
+                    <span id="temperature">--</span>
+                    <span>°C</span>
+                </h2>
+
+                <p id="weather-description">
+                    Weather condition
+                </p>
+
+            </div>
+
+            <!-- Weather Details -->
+
+            <div class="weather-cards">
+
+                <article class="weather-card">
+
+                    <div class="weather-card-icon"
+                        aria-hidden="true">
+                        💧
+                    </div>
+
+                    <h3>Humidity</h3>
+
+                    <p>
+                        <span id="humidity">--</span>%
+                    </p>
+
+                </article>
+
+                <article class="weather-card">
+
+                    <div class="weather-card-icon"
+                        aria-hidden="true">
+                        🌬️
+                    </div>
+
+                    <h3>Wind Speed</h3>
+
+                    <p>
+                        <span id="wind-speed">--</span>
+                        <span id="wind-unit">km/h</span>
+                    </p>
+
+                </article>
+
+                <article class="weather-card">
+
+                    <div class="weather-card-icon"
+                        aria-hidden="true">
+                        🌡️
+                    </div>
+
+                    <h3>Feels Like</h3>
+
+                    <p>
+                        <span id="feels-like">--</span>°C
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Initial Message -->
+
+        <p id="welcome-message" class="welcome-message">
+            Enter a city name to discover its current weather.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Guna | WeatherNow Dashboard
+        </p>
+
+        <p>
+            Powered by Open-Meteo Weather API
+        </p>
+
+    </footer>
+
+</body>
+</html>
